@@ -9,6 +9,7 @@ components with `mod-api`.
 | --- | --- |
 | **Boldy Mods** (`mods/boldy-mods`) | A PvP practice and HUD toolkit: outlines the block or mob you aim at in your own colours, shows your combat numbers (CPS, arrows, armor, effect timers) and trains your timing. Press **F8** for its menu. |
 | **Hive Auto CS** (`mods/hive-autocs`) | A packet mod that sets up a Bedwars Squads custom server on The Hive: type `!autocs`. |
+| **Item Recorder** (`mods/item-recorder`) | A debug packet mod for pack makers: writes how a server's items behave (flight, pushes, damage, blocks) to `client.log` so you can measure and copy them. See [docs/item-recorder.md](docs/item-recorder.md). |
 
 ## Boldy Mods at a glance
 
@@ -70,15 +71,17 @@ Details of every tool: **[docs/features.md](docs/features.md)** and
 2. Build and install:
 
    ```powershell
-   python scriptsuild-mod.py
+   python scripts\build-mod.py
    ```
 
-   This writes `distlock-outline.wasm` and replaces the installed copy in
+   This writes `dist\block-outline.wasm` and replaces the installed copy in
    `%LOCALAPPDATA%\Cinnabar\mods`, keeping your settings. Pass `--no-install` to only build, or set
    `CINNABAR_MODS_DIR` to install elsewhere.
 3. Restart Cinnabar, allow the permissions the mod asks for, and press **F8**.
 
-Hive Auto CS builds the same way with `python scriptsuild-autocs.py`.
+Hive Auto CS builds the same way with `python scripts\build-autocs.py`, and Item Recorder with
+`python scripts\build-recorder.py`. Cinnabar runs one packet mod at a time, so enable either Hive
+Auto CS or Item Recorder, not both.
 
 The installed file is called `block-outline.wasm` for historical reasons (Cinnabar keys settings
 and permission grants by that name); the mod is shown as **Boldy Mods**.

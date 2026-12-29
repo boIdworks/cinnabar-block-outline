@@ -166,6 +166,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "item-recorder"
+version = "0.4.2"
+dependencies = [
+ "bedrock-protocol-contract-1-26-60",
+ "mod-api",
+ "wit-bindgen",
+]
+
+[[package]]
+name = "item-recorder-pack"
+version = "0.4.2"
+dependencies = [
+ "wasm-encoder",
+ "wasmparser",
+ "wit-component",
+]
+
+[[package]]
 name = "itoa"
 version = "1.0.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"

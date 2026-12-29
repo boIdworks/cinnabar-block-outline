@@ -1,0 +1,17 @@
+[package]
+name = "item-recorder"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Item Recorder: a Cinnabar packet mod that records how items behave on a server, for copying them in a pack"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+mod-api.workspace = true
+wit-bindgen = "=0.57.1"
+# Cinnabar's generated Bedrock 1.26.60 codec.
+bedrock-protocol = { package = "bedrock-protocol-contract-1-26-60", git = "https://github.com/cinnabar-mc/cinnabar", rev = "8064f58fba3f2f504a0d5be82dfc32906d7ce49b" }

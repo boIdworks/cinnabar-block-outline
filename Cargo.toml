@@ -1,5 +1,5 @@
 [workspace]
-members = ["mods/boldy-mods", "mods/boldy-mods/pack", "mods/hive-autocs", "mods/hive-autocs/pack"]
+members = ["mods/boldy-mods", "mods/boldy-mods/pack", "mods/hive-autocs", "mods/hive-autocs/pack", "mods/item-recorder", "mods/item-recorder/pack"]
 default-members = ["mods/boldy-mods"]
 resolver = "3"
 
